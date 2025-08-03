@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>바나나 영웅 게임</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #1a1a1a;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: white;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 800px;
+        }
+        
+        h1 {
+            color: #FFD700;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        
+        .game-link {
+            display: inline-block;
+            background: #FF4500;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            margin: 20px 0;
+            transition: background 0.3s;
+        }
+        
+        .game-link:hover {
+            background: #FF6347;
+        }
+        
+        .description {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .features {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .features h3 {
+            color: #FFD700;
+        }
+        
+        .features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .features li {
+            padding: 5px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .features li:before {
+            content: "🍌 ";
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍌 바나나 영웅 게임 🍌</h1>
+        
+        <div class="description">
+            <p>바나나 영웅이 되어 적들을 물리치고 특수 무기들을 수집하는 액션 게임입니다!</p>
+        </div>
+        
+        <a href="banana-hero-fixed.html" class="game-link">🎮 게임 시작하기</a>
+        
+        <div class="features">
+            <h3>게임 특징</h3>
+            <ul>
+                <li>WASD/화살표키로 이동</li>
+                <li>마우스로 조준 및 발사</li>
+                <li>5가지 등급의 무기 시스템 (D, C, B, A, S)</li>
+                <li>레벨업 시스템</li>
+                <li>채팅 명령어 지원</li>
+                <li>특수 효과와 파워업</li>
+            </ul>
+        </div>
+        
+        <div class="features">
+            <h3>조작법</h3>
+            <ul>
+                <li><strong>이동:</strong> WASD 또는 화살표키</li>
+                <li><strong>조준:</strong> 마우스</li>
+                <li><strong>발사:</strong> 마우스 클릭 또는 스페이스바</li>
+                <li><strong>채팅:</strong> Enter키</li>
+            </ul>
+        </div>
+        
+        <div class="features">
+            <h3>명령어</h3>
+            <ul>
+                <li><code>/level [숫자]</code> - 레벨 설정</li>
+                <li><code>/weapon [무기이름]</code> - 무기 변경</li>
+                <li><code>/grade [등급]</code> - 등급별 무기 목록</li>
+                <li><code>/help</code> - 도움말</li>
+            </ul>
+        </div>
+        
+        <p style="margin-top: 40px; opacity: 0.7;">
+            즐거운 게임 되세요! 🎯
+        </p>
+    </div>
+</body>
+</html> 
